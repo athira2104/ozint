@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import './App.css';
-import Sidebar from './components/sidebar';
+import Sidebar from './components/Sidebar';
 import SearchTypeSelection from './components/SearchTypeSelection';
 import SearchInput from './components/SearchInput';
 import SearchResults from './components/SearchResults';
